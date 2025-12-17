@@ -1,0 +1,27 @@
+*.tar.gz
+.vscode
+.vscode/
+.DS_Store
+# Pour éviter de tout mettre sur GitHub
+Compression-zfp/Resultats/*1.bin
+Compression-zfp/Resultats/*2.bin
+Compression-zfp/Resultats/*4.bin
+Compression-zfp/Resultats/*5.bin
+Compression-zfp/Resultats/*6.bin
+Compression-zfp/Resultats/*7.bin
+Compression-zfp/Resultats/*10.bin
+Compression-zfp/Resultats/*12.bin
+Compression-zfp/Resultats/*14.bin
+Compression-zfp/Resultats/*16.bin
+Compression-zfp/Resultats/*18.bin
+Compression-zfp/Resultats/*20.bin
+Compression-zfp/Resultats/*22.bin
+Compression-zfp/Resultats/*24.bin
+Compression-zfp/Resultats/*28.bin
+Compression-zfp/Resultats/*30.bin
+Compression-zfp/Resultats/*32.bin
+Compression-zfp/Resultats/*1e-1.bin
+Compression-zfp/Resultats/*1e-2.bin
+Compression-zfp/Resultats/*1e-4.bin
+Compression-zfp/Resultats/*1e-5.bin
+Compression-zfp/Resultats/*1e-6.bin
